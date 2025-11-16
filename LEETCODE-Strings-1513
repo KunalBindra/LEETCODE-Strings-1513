@@ -1,0 +1,21 @@
+class Solution {
+    public int numSub(String s) {
+        int n=s.length();
+        double M=1e9+7;
+        double tc=0;
+        double cc=0;
+        for(int i=0;i<n;i++)
+        {
+            if(s.charAt(i)=='1')
+            {
+                cc++;
+            }
+            else{
+                cc=0;
+            }
+            tc=(tc+cc)%M;
+
+        }
+        return (int)tc;
+    }
+}
